@@ -1,0 +1,20 @@
+###
+GET http://localhost:8080/api/users
+
+###
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+    "username": "cdiaz12",
+    "password": "123456",
+    "email": "cdiaz@email.com",
+    "roles": ["ADMIN", "USER"]
+}
+
+### 
+GET http://localhost:8080/api/users/69421db7233d206cc67d3a1eq
+
+### 
+GET http://localhost:8080/api/users/find?username=cdiaz
+
